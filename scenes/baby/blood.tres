@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" load_steps=4 format=3 uid="uid://b1jgbij56l7en"]
+
+[ext_resource type="Shader" uid="uid://bu8mxe81hciu" path="res://scenes/baby/blood.gdshader" id="1_jh6ck"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_sva42"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_0ji72"]
+noise = SubResource("FastNoiseLite_sva42")
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_jh6ck")
+shader_parameter/noise = SubResource("NoiseTexture2D_0ji72")
+shader_parameter/noise_shading = 1.0
+shader_parameter/intensity = 0.507
+shader_parameter/color = Color(0.455414, 6.55781e-07, 3.1285e-07, 1)
